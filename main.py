@@ -1,0 +1,5 @@
+print("hello world")
+print(2+3)
+a=int(input("enter something"))
+print(10+a)
+print(10*a)
